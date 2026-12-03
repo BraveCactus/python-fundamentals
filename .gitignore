@@ -93,3 +93,8 @@ compile_commands.json
 # Folders
 .vscode
 __pycache__
+
+# Special folders
+
+# Special files
+*.lock
